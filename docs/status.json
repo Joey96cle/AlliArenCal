@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-07T16:31:14.026835+01:00",
+  "updated_at": "2026-12-08T16:35:45.088019+01:00",
   "events": 29,
   "future_events": 5,
   "archive_start": "2026-01-01",
   "fallback_used": false,
-  "failed_pages": []
+  "failed_pages": [
+    "https://allianz-arena.com/de/events/2027-2028/2027-11: Abruf fehlgeschlagen: https://r.jina.ai/http://allianz-arena.com/de/events/2027-2028/2027-11: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=20) | https://allianz-arena.com/de/events/2027-2028/2027-11: HTTPSConnectionPool(host='allianz-arena.com', port=443): Read timed out. (read timeout=20)"
+  ]
 }
