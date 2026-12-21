@@ -1,8 +1,11 @@
 {
-  "updated_at": "2026-12-20T11:13:17.140871+01:00",
+  "updated_at": "2026-12-21T12:54:52.278211+01:00",
   "events": 32,
   "future_events": 6,
   "archive_start": "2026-01-01",
-  "fallback_used": false,
-  "failed_pages": []
+  "fallback_used": true,
+  "failed_pages": [
+    "https://allianz-arena.com/de/events/2025-2026/2026-5: Abruf fehlgeschlagen: https://r.jina.ai/http://allianz-arena.com/de/events/2025-2026/2026-5: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/http://allianz-arena.com/de/events/2025-2026/2026-5 | https://allianz-arena.com/de/events/2025-2026/2026-5: HTTPSConnectionPool(host='allianz-arena.com', port=443): Read timed out. (read timeout=20)",
+    "Keine zukünftigen Veranstaltungen aus den Quellen erkannt; bestehende ICS-Datei unverändert beibehalten."
+  ]
 }
